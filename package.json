@@ -1,0 +1,30 @@
+{
+  "name": "present-ethics_of_ai",
+  "version": "1.0.0",
+  "description": "Ethics of AI presentation (reveal.js + Chart.js + GSAP) in a Neutralinojs app",
+  "main": "index.js",
+  "scripts": {
+    "copy:vendor": "node scripts/copy-vendor.js",
+    "postinstall": "node scripts/copy-vendor.js",
+    "start": "neu run",
+    "build": "npm run copy:vendor && neu build",
+    "check": "node tools/check-deck.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xploray/present-ethics_of_ai.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xploray/present-ethics_of_ai/issues"
+  },
+  "homepage": "https://github.com/xploray/present-ethics_of_ai#readme",
+  "dependencies": {
+    "chart.js": "^4.6.3",
+    "gsap": "^3.15.1",
+    "reveal.js": "^6.0.2"
+  }
+}

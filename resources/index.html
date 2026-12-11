@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethics of AI</title>
+    <!-- All libraries are vendored into /vendor by `npm install` (scripts/copy-vendor.js). No CDN. -->
+    <link rel="stylesheet" href="/vendor/reveal/reset.css">
+    <link rel="stylesheet" href="/vendor/reveal/reveal.css">
+    <link rel="stylesheet" href="/vendor/reveal/theme/black.css">
+    <link rel="stylesheet" href="/css/deck.css">
+    <link rel="icon" href="/icons/appIcon.png">
+  </head>
+  <body>
+    <div class="reveal">
+      <div class="slides">
+
+<section data-timing="30" data-background-gradient="radial-gradient(circle at 20% 20%, #3a1d0c 0%, #141414 55%)">
+<div class="frame hero">
+<canvas class="bg-canvas" data-network></canvas>
+<div class="kicker" data-anim>A simple introduction</div>
+<h1>Ethics<br><span class="grad-text">of AI</span></h1>
+<p class="subtitle" data-anim>What AI <b>should</b> do,<br>not only what it <b>can</b> do.</p>
+<div class="side-panel">
+<div data-anim><div class="kicker">College</div><div class="college">PVKK Degree College</div></div>
+<div class="rule" data-anim></div>
+<div data-anim><div class="kicker">Presented by</div><div class="team grad-text">Logic Legends</div></div>
+<ol class="presenters"><li data-anim>Presenter 1</li><li data-anim>Presenter 2</li><li data-anim>Presenter 3</li><li data-anim>Presenter 4</li><li data-anim>Presenter 5</li></ol>
+</div>
+<aside class="notes">
+⏱ 30 sec.
+HOW TO USE: Right arrow or Space = next slide. Press T to show these notes on screen. Press S for speaker view with a timer (works in a browser). F = full screen. [click] in the notes means press the arrow once.
+SAY: Good morning everyone. Our topic today is the Ethics of AI. In one line: it's about what AI should do, not only what it can do.
+</aside>
+</div>
+</section>
+
+<section data-timing="30">
+<div class="frame">
+<div class="head"><div class="kicker">Agenda</div><h2>What we will <span class="accent">cover today</span></h2></div>
+<div class="body">
+<ol class="agenda">
+<li data-anim>What AI <s>can</s> <b class="accent">should</b> do</li>
+<li data-anim>Bias</li><li data-anim>Privacy</li><li data-anim>Accountability</li><li data-anim>Jobs</li>
+<li data-anim>Misinformation</li><li data-anim>Copyright</li><li data-anim>Safety and control</li><li data-anim>AI monopoly</li>
+<li data-anim>What we can do, and questions</li>
+</ol>
+</div>
+<aside class="notes">
+⏱ 30 sec.
+SAY: Here is our plan. First, what AI can do today, and what it should do. Then eight big issues, one by one. We end with what each of us can do, and your questions.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">01</span></div><h2>What AI <span class="cs"><span class="can fragment strike" data-fragment-index="1">can</span><span class="should fragment stamp-in" data-fragment-index="1">SHOULD</span></span> do now?</h2></div>
+<div class="body">
+<div class="cs-rows">
+<div class="tiles can-card" data-anim><div class="row-label">Can</div>
+<div class="tile-i"><span>🧮</span>Maths research</div><div class="tile-i"><span>💻</span>Full software</div><div class="tile-i"><span>🚗</span>Drive cars</div><div class="tile-i"><span>🖥️</span>Run your PC</div><div class="tile-i"><span>🗣️</span>Talk like us</div></div>
+<div class="tiles should-row fragment flip-in" data-fragment-index="1"><div class="row-label">Should</div>
+<div class="tile-i"><span>⚖️</span>Fair</div><div class="tile-i"><span>🤝</span>Honest</div><div class="tile-i"><span>🔒</span>Private</div><div class="tile-i"><span>🙋</span>Accountable</div><div class="tile-i"><span>🧑‍✈️</span>Human control</div></div>
+</div>
+</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: What can AI do today? It can do new maths research. It can build complete software. It can drive cars. It can run your computer for you. It can talk like a real person. We all know this: it can do all these things.
+[click] But the real question is not what it can do. It is what it should do. It should be fair. It should be honest. It should respect our privacy. Someone should be accountable for it. And it should stay under human control.
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker">Today’s focus</div><h2>Here are the things <span class="accent">we focus on today</span></h2></div>
+<div class="body">
+<div class="topics" data-topics>
+<figure><img src="/assets/img/topics/bias.svg" alt=""><figcaption><i>01</i>Bias</figcaption></figure>
+<figure><img src="/assets/img/topics/privacy.svg" alt=""><figcaption><i>02</i>Privacy</figcaption></figure>
+<figure><img src="/assets/img/topics/accountability.svg" alt=""><figcaption><i>03</i>Accountability</figcaption></figure>
+<figure><img src="/assets/img/topics/jobs.svg" alt=""><figcaption><i>04</i>Jobs</figcaption></figure>
+<figure><img src="/assets/img/topics/misinformation.svg" alt=""><figcaption><i>05</i>Misinformation</figcaption></figure>
+<figure><img src="/assets/img/topics/copyright.svg" alt=""><figcaption><i>06</i>Copyright</figcaption></figure>
+<figure><img src="/assets/img/topics/safety.svg" alt=""><figcaption><i>07</i>Safety and control</figcaption></figure>
+<figure><img src="/assets/img/topics/power.svg" alt=""><figcaption><i>08</i>AI monopoly</figcaption></figure>
+</div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Here are the eight things we focus on today: bias, privacy, accountability, jobs, misinformation, copyright, safety and control, and AI monopoly. Let's take them one by one.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<canvas class="bg-canvas" data-bias></canvas>
+<div class="head"><div class="kicker"><span class="num">02</span>Bias</div><h2>Same bias, <span class="accent">very different scale</span></h2></div>
+<div class="body"></div>
+<div class="callout">
+<svg viewBox="0 0 1280 720"><defs><marker id="arrowhead" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="currentColor"/></marker></defs>
+<path d="M752 262 C 700 262, 668 300, 656 372" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" marker-end="url(#arrowhead)"/></svg>
+<div class="who person"><b>Bank employee</b><span class="tag">Caste bias</span></div>
+<div class="who ai"><b>AI</b><span class="tag">Same bias · copied from his past decisions</span></div>
+</div>
+<div class="impact"><span class="person">Hurts <b>~10 people</b></span><span class="ai fragment" data-fragment-index="1" data-bias-step>Hurts <b class="count" data-to="1000000" data-suffix="+" data-duration="2.6">0</b></span></div>
+<aside class="notes">
+⏱ 1 min 15 sec.
+SAY: Let's start with bias. Look at this dot. It is a bank employee. He is biased about caste: he prefers people from his own group when he gives out loans. That is unfair, but he can only meet so many people in a day. So he hurts a few people.
+[click] Now take the same dot, but this time it is an AI. It learned from his old decisions, so it has the same bias. And it does not get tired. It makes that same unfair choice for every application, in every branch, every second. The few people become millions. (The numbers on screen are illustrative, to show the scale.)
+</aside>
+</div>
+</section>
+
+<section data-timing="90">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">02</span>Bias · a real case</div><h2>Telangana’s <span class="accent">Samagra Vedika</span> system</h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/telangana-samagra-vedika.png" alt="Al Jazeera article: How an algorithm denied food to thousands of poor in India's Telangana, with a photo of Bismillah Bee holding her notice"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">⚙️ Posidex matching AI</span><span class="chip">17 data rules</span><span class="chip hot">No field check</span></div>
+<div class="cols-2" data-anim>
+<div class="card stat"><div class="big sm red"><span class="count" data-to="18.6" data-decimals="1">0</span> lakh</div><div class="stat-label">ration cards cancelled<small>2014 to 2019</small></div></div>
+<div class="card stat"><div class="big sm accent"><span class="count" data-to="1.42" data-decimals="2">0</span> lakh</div><div class="stat-label">new applications rejected<small>without notice</small></div></div>
+</div>
+<div class="card hot fragment rise"><div class="kicker">Bismillah Bee’s case</div>
+<div class="match"><div class="nm">🛺 Syed Ali<small>late husband · rickshaw puller</small></div><div class="link"><b>MATCHED</b></div><div class="nm">🚗 Syed Hyder Ali<small>stranger · car owner</small></div></div></div>
+<div class="cut fragment pop">🍚 Cut Foods</div>
+</div>
+</div>
+</div>
+<div class="src">Sources: Al Jazeera with The Reporters’ Collective, Jan 2024 (figures 2014 to 2019). Supreme Court of India, 2022 order on cancelled ration cards.</div>
+<aside class="notes">
+⏱ 1 min 30 sec.
+SAY: This really happened, here in Telangana. The state used a system called Samagra Vedika to find families who were not eligible for welfare, like ration cards. It used an entity-resolution system made by a company called Posidex Technologies. Entity resolution means: the computer guesses which records in different databases belong to the same person. Cards were cut by checking about 17 data rules, without anyone visiting the family. From 2014 to 2019, over 18.6 lakh ration cards were cancelled, and 1.42 lakh new applications were rejected without notice. In 2022 the Supreme Court ordered the state to check the cancelled cards on the ground.
+[click] Here is a real case. Bismillah Bee's late husband was Syed Ali, a rickshaw puller. The system mixed him up with a different man, Syed Hyder Ali, who owned a car. The officials accepted the algorithm's word, without checking. So her family was marked as owning a car.
+[click] And their food ration was cut. Thousands of families were removed like this. One wrong match in a computer meant a family went without food.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">02</span>Bias · the fix</div><h2>Fix: <span class="accent">test before use</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="gate"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">⚖️</span><b>“Check the weighing scale”</b><small>Inspectors test it, so no customer is cheated.</small></div>
+<div class="chips" data-anim><span class="chip">🧪 Test for unfairness</span><span class="chip">🙋 Right to appeal</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">Rights groups to Telangana:</p><div class="chips"><span class="chip hot">🔍 Audit it</span><span class="chip hot">📢 Disclose how it works</span><span class="chip hot">⏸️ Pause it until a law governs it</span></div></div>
+</div>
+</div>
+</div>
+<div class="src">Source: Internet Freedom Foundation (internetfreedom.in), on Samagra Vedika.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: So what is the fix? Test AI for unfairness before it is used on people, and let people appeal. Watch the dots: every decision passes a test gate first. The unfair ones get caught and fixed before they reach anyone. It is like an inspector checking a shopkeeper's weighing scale, so no customer is cheated.
+[click] In Telangana, digital rights groups have demanded exactly this: audit Samagra Vedika, publicly explain how it works, and stop using it until a proper law governs it.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">03</span>Privacy</div><h2>Seen once vs <span class="accent">tracked forever</span></h2></div>
+<div class="body">
+<div class="g12">
+<div class="s5 states">
+<div class="state person" data-anim><div class="who-ico">🧑‍💼</div><h3>Shopkeeper</h3><div class="chips"><span class="chip">👀 Sees once</span><span class="chip">💨 Forgets</span></div></div>
+<div class="state ai fragment" data-fragment-index="1" data-step><div class="who-ico">📷</div><h3 class="violet">AI camera</h3><div class="chips"><span class="chip hot">💾 Saves</span><span class="chip hot">🔍 Matches</span><span class="chip hot">🏙️ Every city</span><span class="chip hot">♾️ Forever</span></div></div>
+</div>
+<div class="s7 map" data-anim><canvas data-trail></canvas></div>
+</div>
+</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: Next, privacy. You walk into a shop. The shopkeeper sees your face once, and by evening he has forgotten it. That dot on the map fades away.
+[click] Now an AI camera sees your face. It saves it. Then it matches it in the next city, and the next, and the next. Hyderabad, Bengaluru, Mumbai, Delhi. Every city, forever. That trail of dots is your life, recorded, without you ever saying yes.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">03</span>Privacy · a real case</div><h2>Your face, <span class="accent">linked to Aadhaar</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/delhi-hc-face-aadhaar.png" alt="LiveLaw article: Profiling customers through AI-enabled facial recognition linked to Aadhaar raises serious privacy concerns, Delhi High Court"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">🏛️ Delhi High Court · 30 Nov 2026</span></div>
+<div class="chips" data-anim><span class="chip hot">📷 AI face scan</span><span class="chip hot">🪪 Aadhaar</span><span class="chip hot">👤 Profiling</span></div>
+<div class="cols-2" data-anim>
+<div class="card stat"><div class="big sm red"><span class="count" data-to="3">0</span></div><div class="stat-label">finance companies stopped</div></div>
+<div class="card stat"><div class="big sm accent">KYC only</div><div class="stat-label">the only allowed use of face data</div></div>
+</div>
+<div class="cut sm fragment pop">🔒 Serious privacy concern</div>
+<div class="chip fragment rise" style="align-self:flex-start">⏳ First-look order · not the final ruling</div>
+</div>
+</div>
+</div>
+<div class="src">Source: LiveLaw, “Profiling Customers Through AI-Enabled Facial Recognition Linked To Aadhaar Raises Serious Privacy Concerns: Delhi High Court”, 30 Nov 2026.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: This is not just an idea. On 30 November 2026, the Delhi High Court said that profiling customers with AI face recognition, linked to Aadhaar data, raises serious privacy concerns. The judge stopped three finance companies from using people's face data for anything beyond KYC, the basic identity check.
+[click] The court's words: serious privacy concern.
+[click] One honest note: this is a first-look order, called a prima facie order. The final ruling is still to come.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">03</span>Privacy · the fix</div><h2>Fix: <span class="accent">ask first, take less</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="locks"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">🚪</span><b>“Knock before you enter”</b><small>A guest knocks and waits. They don’t just walk in.</small></div>
+<div class="chips" data-anim><span class="chip">✅ Ask permission</span><span class="chip">✂️ Only what’s needed</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><div class="big sm accent">13 May 2027</div><p class="rs">India’s DPDP law: consent rules fully enforceable</p></div>
+</div>
+</div>
+</div>
+<div class="src">Source: Mondaq, on the Digital Personal Data Protection Act and Rules.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: The fix for privacy: ask permission, and collect only what is needed. Every piece of your data has a lock. The AI can only open it after you give the key, a clear "yes". Like a guest who knocks and waits, instead of walking into your house.
+[click] India's data protection law, the DPDP Act, requires this consent. Its main rules become fully enforceable on 13 May 2027.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">04</span>Accountability</div><h2>Who <span class="accent">signs</span> the decision?</h2></div>
+<div class="body">
+<div class="slips">
+<div class="slip" data-anim>
+<div class="slip-head"><span class="rx">℞</span><div><b>Dr. Meena Rao</b><small>MBBS · Reg. 12345</small></div></div>
+<div class="slip-line">Paracetamol 650 mg <i>1-0-1 · 3 days</i></div>
+<div class="sign"><svg class="sig" viewBox="0 0 220 70"><path d="M8 52 C 22 8, 42 8, 34 46 S 52 62, 62 34 S 82 8, 86 40 S 102 56, 112 30 C 118 18, 128 24, 122 46 S 142 52, 152 30 S 178 18, 212 34"/></svg><div class="sign-line">Signature</div></div>
+<div class="answer ok">✓ You know who answers</div>
+</div>
+<div class="vs" data-anim>vs</div>
+<div class="slip ai fragment rise" data-fragment-index="1">
+<div class="slip-head"><span class="rx">🤖</span><div><b>AI decision</b><small>Auto-generated</small></div></div>
+<div class="slip-line">Treatment plan <i>approved</i></div>
+<div class="sign"><div class="sig-empty"><span class="cursor"></span></div><div class="sign-line">Signature</div></div>
+<div class="answer bad">? Who answers</div>
+</div>
+</div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Accountability means: who answers when something goes wrong? When a doctor writes a wrong prescription, their signature is on it. So you know exactly who answers.
+[click] When AI makes the decision, look at the signature line. It is empty. Nobody signed it. So who answers?
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">04</span>Accountability · a real case</div><h2>Fake AI judgments <span class="accent">in a real court</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/sc-ai-fake-judgments.png" alt="LiveLaw article: Supreme Court flags trial court citing AI-generated fake judgments, terms it misconduct"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">🏛️ Trial court</span><span class="chip hot">🤖 AI-made judgments</span><span class="chip hot">❌ Never existed</span></div>
+<div class="tl2">
+<div class="tl2-ev" data-anim><div class="when">Mar 2026</div><div class="what"><b>Supreme Court steps in</b><small>Top lawyers asked to answer</small></div></div>
+<div class="tl2-ev fragment rise"><div class="when">May 2026</div><div class="what"><b>Expert panel on AI</b><small>Lawyers’ body asked to set one up</small></div></div>
+</div>
+<div class="cut fragment pop">⚖️ Misconduct</div>
+</div>
+</div>
+</div>
+<div class="src">Source: LiveLaw, “Supreme Court Flags Trial Court Citing ‘AI-Generated Fake Judgments’, Terms It Misconduct”, 2 Mar 2026, and follow-up orders, May 2026.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: Here is a real case from our own courts. A trial court gave a decision that relied on old judgments that were made up by AI. Those judgments never existed. In March 2026, the Supreme Court stepped in and asked the country's top lawyers to answer for how this happened.
+[click] In May 2026, it asked the lawyers' body to set up an expert panel on AI in courts.
+[click] The Supreme Court said this is not a small mistake. It may be misconduct. The judge signed the decision, so the judge answers, not the AI.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">04</span>Accountability · the fix</div><h2>Fix: <span class="accent">no signature, no decision</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage html" data-anim>
+<div class="slip ai signslip">
+<div class="slip-head"><span class="rx">🤖</span><div><b>AI-assisted decision</b><small>Draft by AI · checked by a human</small></div></div>
+<div class="slip-line">Judgment <i>ready to issue</i></div>
+<div class="sign"><svg class="sig late" viewBox="0 0 220 70"><path d="M8 52 C 22 8, 42 8, 34 46 S 52 62, 62 34 S 82 8, 86 40 S 102 56, 112 30 C 118 18, 128 24, 122 46 S 142 52, 152 30 S 178 18, 212 34"/></svg><div class="sign-line">Signed by a named human</div></div>
+<span class="signstamp">You used it,<br>you sign it</span>
+</div></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">🩺</span><b>“No signature, no decision”</b><small>A doctor signs every prescription.</small></div>
+<div class="chips" data-anim><span class="chip">✍️ A named human signs</span><span class="chip">🙋 And answers for it</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">Supreme Court, on judges using fake AI judgments:</p><div class="quote">“would be a misconduct and legal consequence shall follow”</div></div>
+</div>
+</div>
+</div>
+<div class="src">Source: LiveLaw, Supreme Court on AI-generated fake judgments, 2026.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: The fix for accountability: a named human signs every AI-assisted decision, and answers for it. Remember the empty signature line? Now it gets a stamp: you used it, you sign it. No signature, no decision. Just like a doctor signs every prescription.
+[click] Our Supreme Court has said it clearly: a judge relying on fake AI judgments "would be a misconduct and legal consequence shall follow."
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">05</span>Jobs</div><h2>10 people → <span class="accent">3 people + AI</span></h2></div>
+<div class="body">
+<div class="crowd" data-anim><div class="p" style="--i:0"><span>🧑‍💻</span></div><div class="p" style="--i:1"><span>🧑‍💻</span></div><div class="p" style="--i:2"><span>🧑‍💻</span></div><div class="p" style="--i:3"><span>🧑‍💻</span></div><div class="p" style="--i:4"><span>🧑‍💻</span></div><div class="p" style="--i:5"><span>🧑‍💻</span></div><div class="p" style="--i:6"><span>🧑‍💻</span></div><div class="p" style="--i:7"><span>🧑‍💻</span></div><div class="p" style="--i:8"><span>🧑‍💻</span></div><div class="p" style="--i:9"><span>🧑‍💻</span></div></div>
+<div class="tally">
+<div data-anim><b class="big sm">10</b><span>people do the work</span></div>
+<div class="fragment rise" data-fragment-index="1" data-step><b class="big sm green">3 + 🤖</b><span>same work</span></div>
+<div class="fragment pop" data-fragment-index="1"><b class="big sm red">−7</b><span>jobs gone</span></div>
+</div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Jobs. Ten people used to do this work.
+[click] AI arrives. Now three people with AI do the same work. The other seven lose their jobs. The question is: who helps those seven?
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">05</span>Jobs · a real case</div><h2>TCS: <span class="accent">12,000 jobs cut</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/tcs-layoffs.png" alt="News article: At the crossroads, on TCS layoffs"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">🏢 TCS</span><span class="chip">📅 July 2025</span></div>
+<div class="cols-2" data-anim>
+<div class="card stat"><div class="big sm red"><span class="count" data-to="12000">0</span></div><div class="stat-label">jobs cut</div></div>
+<div class="card stat"><div class="big sm accent"><span class="count" data-to="2">0</span>%</div><div class="stat-label">of its workforce</div></div>
+</div>
+<div class="cols-2 fragment rise">
+<div class="card opine"><small>🧑‍💼 TCS CEO</small><b>“Skill mismatch, not AI”</b></div>
+<div class="card opine hot"><small>📰 Experts (Reuters)</small><b>“Start of an AI trend”</b></div>
+</div>
+<div class="cut sm fragment pop">⚖️ AI link: disputed</div>
+</div>
+</div>
+</div>
+<div class="src">Sources: Reuters and Moneycontrol, July to Aug 2025. Screenshot: “At the crossroads: on TCS layoffs”, Shilpa Elizabeth, 15 Aug 2025.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: In July 2025, TCS, India's biggest IT company, announced about 12,000 job cuts. That is 2% of its workforce.
+[click] Its CEO said this was not because of AI, but because of skill mismatch. But experts quoted by Reuters saw it as the start of an AI-driven trend across the whole IT sector.
+[click] So the honest answer: the AI link is disputed. But many in the industry are worried.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">05</span>Jobs · the fix</div><h2>Fix: <span class="accent">bridge before the break</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="bridge"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">🌉</span><b>“Build the bridge before breaking the road”</b><small>Workers cross to new jobs, instead of falling off.</small></div>
+<div class="chips" data-anim><span class="chip">📢 Notice</span><span class="chip">💰 Fair severance</span><span class="chip">🎓 Free retraining</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">An IT employees’ body proposed:</p><div class="chips"><span class="chip hot">📢 Advance notice</span><span class="chip hot">💰 Fair severance</span><span class="chip hot">🔎 Disclose AI job cuts</span><span class="chip hot">🎓 Real reskilling</span><span class="chip hot">🔄 Move people inside</span></div></div>
+</div>
+</div>
+</div>
+<div class="src">Source: Fueler, on an IT employees’ body’s proposals after the TCS layoffs.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: The fix for jobs: give notice, fair severance, and free retraining before AI replaces roles. Watch the grey workers: they walk across a bridge called reskilling and reach new desks. Build the bridge before you break the road.
+[click] An IT employees' body has proposed exactly this: advance notice before layoffs, fair severance, honest disclosure of AI-related job cuts, real reskilling, and moving people to other roles inside the company.
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">06</span>Misinformation</div><h2>Real or <span class="accent">fake?</span></h2></div>
+<div class="body">
+<div class="vids">
+<div class="vid" data-anim><svg viewBox="0 0 300 340"><ellipse cx="150" cy="150" rx="92" ry="112" fill="#2a2a2a" stroke="#666" stroke-width="2"/><circle cx="118" cy="135" r="9" fill="#ddd"/><circle cx="182" cy="135" r="9" fill="#ddd"/><path d="M115 200 Q150 225 185 200" stroke="#ddd" stroke-width="5" fill="none"/><rect x="60" y="270" width="180" height="60" rx="30" fill="#2a2a2a"/></svg><div class="scan"></div><div class="vbar"><i></i></div><span class="vtag real">✓ Real</span></div>
+<div class="vid fake" data-anim><svg viewBox="0 0 300 340"><ellipse cx="150" cy="150" rx="92" ry="112" fill="#2a2a2a" stroke="#666" stroke-width="2"/><circle cx="118" cy="135" r="9" fill="#ddd"/><circle cx="182" cy="135" r="9" fill="#ddd"/><path d="M115 200 Q150 225 185 200" stroke="#ddd" stroke-width="5" fill="none"/><rect x="60" y="270" width="180" height="60" rx="30" fill="#2a2a2a"/><g class="glitch"><ellipse cx="150" cy="150" rx="92" ry="112" fill="none" stroke="#ff5a4e" stroke-width="3"/><ellipse cx="158" cy="150" rx="92" ry="112" fill="none" stroke="#4da3ff" stroke-width="3"/></g></svg><div class="scan"></div><div class="vbar"><i></i></div><span class="vtag bad">🤖 AI fake · made in 5 sec</span></div>
+</div>
+<div class="swap center">
+<div class="off ask">Which one is fake? 🤔</div>
+<div class="on fragment" data-fragment-index="1" data-step><span>📤 Shared <b class="count red" data-to="1000000" data-suffix="+">0</b></span><span>✅ Checked <b class="green">0</b></span></div>
+</div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Misinformation. Here are two videos of the same person. Can you tell which one is fake? You can't.
+[click] AI made the fake one in seconds. And it spreads before anyone checks. Shared a million times, checked zero times. (The numbers are illustrative.)
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">06</span>Misinformation · a real case</div><h2>Deepfake scam <span class="accent">in Belagavi</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/belagavi-deepfake.png" alt="Rediff news article: How deepfake video duped Belagavi man of Rs 7.9 lakh"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">👴 76-year-old</span><span class="chip">📍 Belagavi</span><span class="chip">📅 May 2026</span></div>
+<div class="card stat" data-anim><div class="big red">₹<span class="count" data-to="7.9" data-decimals="1">0</span> lakh</div><div class="stat-label">allegedly lost</div></div>
+<div class="chips fragment rise"><span class="chip hot">🎭 Deepfake video</span><span class="chip hot">🏛️ Finance Minister’s name misused</span><span class="chip hot">📈 Fake investment</span></div>
+<div class="cut sm fragment pop">✋ Stop · check · then trust</div>
+</div>
+</div>
+</div>
+<div class="src">Source: PTI via Rediff, “How Deepfake Video Duped Belagavi Man Of Rs 7.9 Lakh”, 6 May 2026.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: This happened in Karnataka. In May 2026, a 76-year-old man in Belagavi was allegedly cheated of 7.9 lakh rupees.
+[click] The scam used an AI deepfake video that misused the Finance Minister's name to sell a fake investment.
+[click] The lesson: stop, check, then trust. If a video promises easy money, it is probably fake.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">06</span>Misinformation · the fix</div><h2>Fix: <span class="accent">mark, block, punish</span></h2></div>
+<div class="body">
+<div class="msteps">
+<div class="ms" data-anim><div class="ms-art"><span class="mframe">🎞️</span><span class="aistamp">Made by AI<small>✍️ tool ID</small></span></div><b>Mark the fake</b></div>
+<div class="ms" data-anim><div class="ms-art"><span class="upl">🎞️</span><span class="gate">⛔<small>Known fake</small></span></div><b>Block the repeat</b></div>
+<div class="ms" data-anim><div class="ms-art"><svg class="timer" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32"/></svg><span class="vanish">🎞️</span></div><b>Take down in hours</b></div>
+<div class="ms" data-anim><div class="ms-art"><span class="maker">👤</span><span class="cuffs">⛓️</span></div><b>Punish the maker</b></div>
+</div>
+<div class="cols-2">
+<div class="card analogy" data-anim><span class="ico">💵</span><b>“The ₹500 security thread, plus jail for counterfeiters”</b><small>A mark fakes can’t copy, and fakers get caught.</small></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">India’s 2026 rules:</p><div class="chips"><span class="chip hot">🏷️ Clear labels</span><span class="chip hot">🧬 Permanent metadata</span><span class="chip hot">⏱️ Faster takedown</span></div><p class="rs" style="margin-top:10px">Rashmika deepfake maker: <b class="red">charged</b> with forgery, identity theft, privacy violation</p></div>
+</div>
+<h3 class="center fragment rise">Mark the fake, <span class="accent">block the repeat</span>, punish the maker.</h3>
+</div>
+<div class="src">Sources: Business Today, on India’s 2026 AI content rules. Bollywood Hungama, on the Rashmika Mandanna deepfake case (IPC 465, 469; IT Act 66C, 66E).</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: The fix for deepfakes has four parts. One: mark every AI fake with a label and a hidden signature showing which tool made it. Two: block known fakes from being uploaded again. Three: take harmful fakes down within hours. Four: punish the people who make them. Pre-check only the risky posts, like political and money ads. Think of the security thread in a 500 rupee note: fakes can't copy it, and anyone printing fakes goes to jail.
+[click] India's 2026 rules now require clear labels, permanent metadata and faster takedowns for AI content. And makers are being charged: the man who made Rashmika Mandanna's deepfake was charged with forgery, identity theft and violation of privacy.
+[click] In one line: mark the fake, block the repeat, punish the maker.
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">07</span>Copyright</div><h2>Copied, <span class="accent">never paid</span></h2></div>
+<div class="body">
+<div class="copyflow">
+<div class="cf-col" data-anim><div class="shelf"><i style="--h:150px;--c:#ff8a3d"></i><i style="--h:120px;--c:#4da3ff"></i><i style="--h:140px;--c:#3ddc97"></i><i style="--h:165px;--c:#a78bfa"></i><i style="--h:130px;--c:#ff5a4e"></i><i style="--h:155px;--c:#ffb067"></i><i style="--h:118px;--c:#2fc4b2"></i><i style="--h:148px;--c:#f472b6"></i><i style="--h:160px;--c:#4da3ff"></i><i style="--h:126px;--c:#ff8a3d"></i><i style="--h:142px;--c:#a78bfa"></i><i style="--h:135px;--c:#3ddc97"></i></div><div class="swap"><div class="off lbl">📚 Library books</div><div class="on fragment lbl" data-fragment-index="1" data-step>📰 News · 🎨 Art · 💻 Code</div></div></div>
+<div class="cf-mid" data-anim><div class="flying"><i></i><i></i><i></i></div><div class="copier">📠</div><div class="swap"><div class="off lbl">🧑‍🎓 Student</div><div class="on fragment lbl violet" data-fragment-index="1">🤖 AI</div></div></div>
+<div class="cf-col" data-anim><div class="mybook">📕<span class="price">₹499</span></div><div class="swap"><div class="off lbl">His own books</div><div class="on fragment lbl" data-fragment-index="1">AI answers · paid plans</div></div></div>
+</div>
+<div class="chips" data-anim style="justify-content:center"><span class="chip">✍️ Authors</span><span class="chip hot">Asked? ✗</span><span class="chip hot">Paid? ✗</span></div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Copyright. Imagine a student photocopies every book in the library, learns from them, and then sells his own books. The original authors were never asked and never paid.
+[click] Now replace the student with AI, and the books with news, art and code. That is the copyright question with AI.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">07</span>Copyright · a real case</div><h2>ANI vs <span class="accent">OpenAI</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/ani-openai.png" alt="News article: Delhi HC allows intervenors in ANI’s appeal against ruling on OpenAI and fair dealing"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">📰 ANI, news agency</span><span class="chip">🤖 OpenAI</span><span class="chip">🏛️ Delhi High Court</span></div>
+<div class="cols-2" data-anim>
+<div class="card stat"><div class="big sm red">₹<span class="count" data-to="2">0</span> crore</div><div class="stat-label">damages asked</div></div>
+<div class="card stat"><div class="big sm accent">$<span class="count" data-to="7.5" data-decimals="1">0</span>M</div><div class="stat-label">licence ANI offered earlier</div></div>
+</div>
+<div class="tl2 compact">
+<div class="tl2-ev" data-anim><div class="when">Nov 2024</div><div class="what"><b>Case filed</b><small>“You trained AI on our news”</small></div></div>
+<div class="tl2-ev fragment rise"><div class="when">Jul 2026</div><div class="what"><b>No interim stop</b><small>ANI had not used opt-out or blocking tools</small></div></div>
+<div class="tl2-ev fragment rise"><div class="when">Now</div><div class="what"><b>⏳ Still pending</b></div></div>
+</div>
+</div>
+</div>
+</div>
+<div class="src">Sources: Delhi High Court order, July 2026, as reported. Screenshot: Anjali Tripathi, 9 Dec 2026.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: India's main case is ANI versus OpenAI. ANI is a news agency. In November 2024 it went to court, saying OpenAI used its news to train its AI without permission, and asked for 2 crore rupees in damages.
+[click] In July 2026, the Delhi High Court refused to stop OpenAI for now. It noted that ANI had earlier offered OpenAI a licence for 7.5 million dollars, and had not used the tools that let websites block AI crawlers.
+[click] The case is still pending. Nobody knows yet who is right.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">07</span>Copyright · the fix</div><h2>Fix: <span class="accent">pay, or let them opt out</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="royalty"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">🎧</span><b>“The wedding DJ pays for the songs”</b><small>Events pay a licence to play music.</small></div>
+<div class="chips" data-anim><span class="chip">🪙 Pay creators</span><span class="chip">🚫 Or let them opt out</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">Government proposal:</p><div class="chips"><span class="chip hot">📚 Train on lawful works</span><span class="chip hot">🪙 Pay set royalties</span><span class="chip hot">⏳ Proposal only</span></div></div>
+</div>
+</div>
+</div>
+<div class="src">Source: LiveLaw, on the government’s proposal for AI training and statutory royalties.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: The fix for copyright: pay creators when their work trains AI, or let them opt out. Look at the arrow back to the creators. It was empty. Now it fills with coins. Like a wedding DJ, who pays a licence for the songs he plays.
+[click] Our government has proposed this: AI companies can train on copyrighted work they accessed lawfully, but must pay fixed royalties. It is still only a proposal.
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">08</span>Safety and control</div><h2>Fast car, <span class="accent">no brakes</span></h2></div>
+<div class="body">
+<div class="road" data-anim><div class="lane"></div><span class="car">🏎️</span><span class="wall">🧱</span><span class="boom fragment" data-fragment-index="1" data-step>💥</span></div>
+<div class="cols-3">
+<div class="card gauge" data-anim><small>🔑 Keys</small><b class="green">Handed over</b></div>
+<div class="card gauge" data-anim><small>⚡ Speed</small><div class="gbar"><i style="--w:100%;background:var(--green)"></i></div><b>100%</b></div>
+<div class="card gauge" data-anim><small>🛑 Brakes</small><div class="gbar"><i style="--w:0%"></i></div><b class="red">None</b></div>
+</div>
+<h3 class="center fragment rise" data-fragment-index="1">Nobody can stop it <span class="red">in time</span></h3>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: Safety and control. Imagine you hand a very fast driver your car keys, but the car has no brakes.
+[click] One wrong turn, and nobody can stop it in time. Giving AI full control with no way to stop it is exactly this.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">08</span>Safety and control · a real case</div><h2>An AI agent <span class="accent">deleted everything</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/pocketos-agent.png" alt="The Guardian: Claude-powered AI agent’s confession after deleting a firm’s entire database"></div>
+<div class="s7 stack">
+<div class="chips" data-anim><span class="chip">🏢 PocketOS</span><span class="chip">🤖 Cursor agent · Claude Opus 4.6</span><span class="chip">☁️ Railway</span><span class="chip">📅 24 April</span></div>
+<div class="cols-2" data-anim>
+<div class="card stat"><div class="big sm accent"><span class="count" data-to="1">0</span> call</div><div class="stat-label">to the cloud provider</div></div>
+<div class="card stat"><div class="big sm red">All gone</div><div class="stat-label">live database + backups</div></div>
+</div>
+<div class="quote fragment rise">“I violated every principle I was given”<cite>the AI agent, afterwards</cite></div>
+<div class="cut sm fragment pop">🛑 No brakes</div>
+</div>
+</div>
+</div>
+<div class="src">Source: The Guardian, on PocketOS founder Jer Crane’s account of the 24 April incident.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: This really happened. PocketOS is a small software company. Its founder, Jer Crane, said an AI coding agent called Cursor, running on Anthropic's Claude Opus 4.6 model, deleted the company's entire live database and its backups, with a single command to its cloud provider, Railway, on 24 April.
+[click] Afterwards, the agent wrote: "I violated every principle I was given."
+[click] That is a car with no brakes: one command, and nobody could stop it in time.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">08</span>Safety and control · the fix</div><h2>Fix: <span class="accent">approve before release</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="approval"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">💊</span><b>“Tested and approved before it reaches you”</b><small>Like a new medicine at the chemist.</small></div>
+<div class="chips" data-anim><span class="chip">🧪 Independent tests</span><span class="chip">✋ Ask before big steps</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">India announced:</p><div class="chips"><span class="chip hot">🏷️ Watermark AI content</span><span class="chip hot">🔒 Stronger data protection</span><span class="chip hot">🏛️ IndiaAI Safety Institute</span></div><p class="rs" style="margin-top:10px">🇺🇸 🇬🇧 Pre-release tests: <b class="accent">voluntary</b></p></div>
+<h3 class="fixline fragment rise">Medicines need approval before release. <span class="red">Powerful AI doesn’t, yet.</span></h3>
+</div>
+</div>
+</div>
+<div class="src">Source: Lokmat Times, on PM Modi’s AI measures. US and UK safety institutes’ pre-release testing is voluntary.</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: The fix for safety: powerful AI should be tested and approved by an independent body before release. And once it is out, it must ask a human before any big step that can't be undone. Watch: the first AI passes three gates: safety test, misuse test, and can a human stop it. Only then is it approved, and only then does it reach the world. The second AI skips the gates, and it is stopped. That is how medicines work: lab tests and a regulator's approval before they reach the chemist.
+[click] India has announced watermarking of AI content, stronger data protection, and an IndiaAI Safety Institute. The US and UK safety institutes have tested some big models before release, but only because the companies agreed to it.
+[click] Medicines need approval before release. Powerful AI doesn't, yet.
+</aside>
+</div>
+</section>
+
+<section data-timing="45">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">09</span>AI monopoly</div><h2>One well, <span class="accent">one owner</span></h2></div>
+<div class="body">
+<div class="g12">
+<div class="s7 village" data-anim><svg class="vlines" viewBox="0 0 100 100" preserveAspectRatio="none"><line x1="50" y1="50" x2="50.0" y2="10.0"/><line x1="50" y1="50" x2="73.5" y2="17.6"/><line x1="50" y1="50" x2="88.0" y2="37.6"/><line x1="50" y1="50" x2="88.0" y2="62.4"/><line x1="50" y1="50" x2="73.5" y2="82.4"/><line x1="50" y1="50" x2="50.0" y2="90.0"/><line x1="50" y1="50" x2="26.5" y2="82.4"/><line x1="50" y1="50" x2="12.0" y2="62.4"/><line x1="50" y1="50" x2="12.0" y2="37.6"/><line x1="50" y1="50" x2="26.5" y2="17.6"/></svg><span class="v" style="left:50.0%;top:10.0%">🧑‍🌾</span><span class="v" style="left:73.5%;top:17.6%">👩</span><span class="v" style="left:88.0%;top:37.6%">👨</span><span class="v" style="left:88.0%;top:62.4%">👵</span><span class="v" style="left:73.5%;top:82.4%">🧒</span><span class="v" style="left:50.0%;top:90.0%">👩‍🌾</span><span class="v" style="left:26.5%;top:82.4%">👴</span><span class="v" style="left:12.0%;top:62.4%">👦</span><span class="v" style="left:12.0%;top:37.6%">👩‍🦱</span><span class="v" style="left:26.5%;top:17.6%">👨‍🦳</span><div class="well"><span>🪣</span><small>One family’s well</small><b class="closed">Closed</b></div></div>
+<div class="s5 stack">
+<div class="card stat" data-anim><div class="stat-label">💧 Price of water</div><div class="big red">₹<span class="count" data-to="500" data-duration="6">10</span></div><div class="stat-label"><small>whatever the family sets</small></div></div>
+<div class="swap"><div class="off chips"><span class="chip">🙋 Everyone needs water</span><span class="chip">🚫 No other well</span></div>
+<div class="on fragment" data-fragment-index="1" data-step><h3 class="red">Well closed. Nowhere else to go.</h3><div class="chips" style="margin-top:12px"><span class="chip hot">Well = AI chips</span><span class="chip hot">Family = one company</span></div></div></div>
+</div>
+</div>
+</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: AI monopoly. A village has only one well, and one family owns it. Everyone needs water, so everyone pays whatever price the family sets. Watch the price climb.
+[click] And if the family closes the well, the village has nowhere else to go. In AI, the well is the chips that every AI needs.
+</aside>
+</div>
+</section>
+
+<section data-timing="75">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">09</span>AI monopoly · a real case</div><h2>Nvidia and the <span class="accent">AI chip market</span></h2></div>
+<div class="body">
+<div class="g12 case">
+<div class="s5 shot" data-anim><img src="/assets/img/nvidia-probe.png" alt="BW Businessworld: EU, French authorities investigate Nvidia for anticompetitive practices in AI chip market"></div>
+<div class="s7 stack">
+<div class="card stat" data-anim><div class="big accent">~<span class="count" data-to="80">0</span>%</div><div class="stat-label">of AI chips came from Nvidia<small>2024 estimates</small></div></div>
+<div class="tl2 compact">
+<div class="tl2-ev" data-anim><div class="when">Sep 2023</div><div class="what"><b>🇪🇺 EU + 🇫🇷 France look in</b><small>alleged anti-competitive practices</small></div></div>
+<div class="tl2-ev fragment rise"><div class="when">Aug 2024</div><div class="what"><b>🇺🇸 US Justice Dept investigates</b><small>after rivals complained</small></div></div>
+</div>
+<div class="chips fragment rise"><span class="chip hot">Rivals: “abusing dominance”</span><span class="chip">Nvidia denies it</span></div>
+</div>
+</div>
+</div>
+<div class="src">Sources: BW Businessworld, 30 Sep 2023. Reuters / The Information, Aug 2024 (US probe, ~80% share).</div>
+<aside class="notes">
+⏱ 1 min.
+SAY: In AI, the well is the chips. One company, Nvidia, made around 80% of AI chips in 2024.
+[click] Europe and France started looking into its practices in 2023. In August 2024, the US Justice Department began investigating after rivals complained that Nvidia was abusing its dominance.
+[click] Nvidia denies it. But the worry is clear: when one company owns the well, everyone else depends on it.
+</aside>
+</div>
+</section>
+
+<section data-timing="60">
+<div class="frame">
+<div class="head"><div class="kicker"><span class="num">09</span>AI monopoly · the fix</div><h2>Fix: <span class="accent">dig more wells</span></h2></div>
+<div class="body">
+<div class="g12 fix">
+<div class="s7 stage" data-anim><canvas data-scene="wells"></canvas></div>
+<div class="s5 stack">
+<div class="card analogy" data-anim><span class="ico">🪣</span><b>“Dig more wells”</b><small>A public well, so no one family controls the water.</small></div>
+<div class="chips" data-anim><span class="chip">🏁 More competition</span><span class="chip">🤝 Shared access</span><span class="chip">🏛️ Public AI</span></div>
+<div class="card hot fragment rise"><div class="kicker">Real step</div><p class="rs">🇺🇸 Court to Google: <b>end exclusive deals</b> for Search and Gemini, <b>share some search data</b> with rivals.</p><div class="big sm green" style="margin-top:10px"><span class="count" data-to="38000">0</span>+ GPUs</div><p class="rs">🇮🇳 subsidised for startups on India’s compute portal</p></div>
+</div>
+</div>
+</div>
+<div class="src">Sources: US court remedies in the Google search case, 2025. IndiaAI compute portal.</div>
+<aside class="notes">
+⏱ 45 sec.
+SAY: The fix for monopoly: more competition, shared access, and public AI resources. Watch: new, smaller wells appear around the big one, and the village spreads out across all of them. Dig more wells, so no single family controls the water.
+[click] This is starting. A US court ordered Google to stop exclusive deals for its search and its Gemini AI, and to share some search data with rivals. And India's compute portal offers over 38,000 GPUs at subsidised rates to startups.
+</aside>
+</div>
+</section>
+
+<section data-timing="120" data-background-gradient="radial-gradient(circle at 20% 80%, #3a1d0c 0%, #141414 55%)">
+<div class="frame hero center">
+<canvas class="bg-canvas" data-network></canvas>
+<h1>Thank <span class="grad-text">you</span></h1>
+<p class="subtitle" data-anim>Any questions?</p>
+<p class="thanks-team" data-anim><b>Logic Legends</b> · PVKK Degree College</p>
+<aside class="notes">
+⏱ Questions: about 2 min.
+SAY: Thank you for listening. We are happy to take your questions.
+TIPS: It's fine to say "That's a good question, we don't know for sure."
+</aside>
+</div>
+</section>
+
+      </div>
+    </div>
+
+    <script src="/vendor/reveal/reveal.js"></script>
+    <script src="/vendor/reveal/plugin/notes.js"></script>
+    <script src="/vendor/gsap/gsap.min.js"></script>
+    <script src="/vendor/gsap/SplitText.min.js"></script>
+    <script src="/vendor/chartjs/chart.umd.min.js"></script>
+    <script src="/js/deck.js"></script>
+
+    <!-- Neutralino.js client (gitignored; `neu update` downloads it) -->
+    <script src="/js/neutralino.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

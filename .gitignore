@@ -1,0 +1,19 @@
+# Developer tools' files
+.lite_workspace.lua
+
+# Neutralinojs binaries and builds
+/bin
+/dist
+
+# Neutralinojs client (minified)
+neutralino.js
+
+# Neutralinojs related files
+.storage
+*.log
+
+# npm dependencies
+node_modules/
+
+# reveal.js copied from node_modules by `npm run copy:reveal`
+/resources/vendor/
