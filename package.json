@@ -8,7 +8,13 @@
     "postinstall": "node scripts/copy-vendor.js",
     "start": "neu run",
     "build": "npm run copy:vendor && neu build",
-    "check": "node tools/check-deck.mjs"
+    "check": "node tools/check-deck.mjs",
+    "build:html": "node scripts/build-html.js",
+    "build:ppt": "npm run build:html && node tools/export-pptx.mjs",
+    "build:notes": "python3 tools/build-notes.py",
+    "build:all": "npm run build:exe && npm run build:ppt && npm run build:notes",
+    "build:exe": "npm run copy:vendor && neu build --embed-resources && sh scripts/package-mac.sh",
+    "build:pdf": "npm run build:ppt"
   },
   "repository": {
     "type": "git",
@@ -26,5 +32,8 @@
     "chart.js": "^4.6.3",
     "gsap": "^3.15.1",
     "reveal.js": "^6.0.2"
+  },
+  "devDependencies": {
+    "pptxgenjs": "^4.0.1"
   }
 }

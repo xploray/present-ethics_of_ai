@@ -682,7 +682,7 @@
     const items = $$(frame, '[data-anim]:not([data-id])');
     if (items.length) {
       activeTweens.push(gsap.fromTo(items, { autoAlpha: 0, y: 40, scale: 0.97, filter: 'blur(12px)' }, {
-        autoAlpha: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: 1, ease: 'expo.out', stagger: 0.07, delay: 0.3, clearProps: 'transform,filter',
+        autoAlpha: 1, y: 0, scale: 1, filter: 'blur(0px)', duration: 1, ease: 'expo.out', stagger: 0.07, delay: 0.3, clearProps: 'transform,filter,opacity,visibility', // hand state back to CSS (step swaps hide items)
       }));
     }
     const words = $$(frame, 'h1 .word, .head h2 .word');
